@@ -81,7 +81,7 @@
 		"magic-sdk": "13.6.0",
 		"marked": "^4.2.12",
 		"next": "13.2.4",
-		"papaparse": "5.4.0",
+		"papaparse": "5.7.1",
 		"react": "18.2.0",
 		"react-dom": "18.2.0",
 		"react-ga4": "2.1.0",
